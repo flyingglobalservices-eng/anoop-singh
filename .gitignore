@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Plugin runtime files (status and local memory database)
+.claude-flow/
+.swarm/
