@@ -23,5 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 
-# Plugin runtime status files (rewritten every session)
+# Plugin runtime files (status and local memory database)
 .claude-flow/
+.swarm/
